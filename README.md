@@ -1,5 +1,17 @@
 # Rowhouse · Auditorium booking
 
+**[Open the live app](https://div68143.github.io/sb1-jw5hhy/)**
+
+## Public edition
+
+The live version uses [web](web/) on GitHub Pages and a [shared data service](service/) with persistent storage. It opens a new workspace automatically. Use **Workspace** to copy the private key for use on another device. Keep it confidential. Use test data only.
+
+Create an item and share its invitation link with another browser or device. Each organizer controls their own records. Use a private window to try the guest flow.
+
+## Local Python edition
+
+The original Python application below runs independently with local accounts and its own database. Local and online data are separate.
+
 Schedule performances, choose seats on a 10 × 10 map, issue a booking reference and print or cancel tickets.
 
 1. The first local account is the organizer. Register it before allowing other people to connect. Create a future show with a venue and local start time.
